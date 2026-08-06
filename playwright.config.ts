@@ -26,10 +26,7 @@ export default defineConfig({
   globalSetup: './global-setup.ts',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    /* Base URL to use in actions like `await page.goto('')`. */
-    // baseURL: 'http://localhost:3000',
-
-    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
+    storageState: 'auth-user.json',
     trace: 'on-first-retry',
   },
 
